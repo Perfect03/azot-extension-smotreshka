@@ -1,0 +1,34 @@
+{
+  "name": "smotreshka",
+  "version": "0.1",
+  "description": "This extension for Azot lets you to download content from the Smotreshka streaming service.",
+  "homepage": "https://smotreshka.tv",
+  "config": {
+    "title": "Smotreshka",
+    "icon": "https://play-lh.googleusercontent.com/UjcBpQEu3pvOVK-z59pCHjEdHNszhP9KtO8QhTUcrhc33NEKilhY7HPjJbIKXrWMug=w480-h960-rw"
+  },
+  "keywords": [
+    "streaming-services"
+  ],
+  "author": {
+    "name": "Perfect03"
+  },
+  "license": "MIT",
+  "main": "dist/main.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "azt dev",
+    "build": "esbuild main.js --bundle --platform=node --outfile=dist/main.js",
+    "test": "vitest"
+  },
+  "engines": {
+    "azot": ">=4.3.10"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.11",
+    "vitest": "^4.0.18",
+    "lifestream-api": "file:./lifestream-api"
+  }
+}
